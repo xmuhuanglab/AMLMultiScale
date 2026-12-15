@@ -14,12 +14,12 @@ The Python scripts are used to identify functional hits from CRE-targeting, gene
 
 | Script | Description | Input data |
 |---|---|---|
-| `CRE_proliferation_hit.py` | Hit identification in CRE proliferation screens | `Supplement Table: CRE.xlsx` |
-| `CRE_drug_hit.py` | Hit identification in CRE drug response screens | `Supplement Table: CRE.xlsx` |
-| `Gene_proliferation_hit.py` | Hit identification in gene proliferation screens | `Supplement Table: Gene.xlsx` |
-| `Gene_drug_hit.py` | Hit identification in gene drug response screens | `Supplement Table: Gene.xlsx` |
-| `BE_proliferation_hit.py` | Hit identification in base editing proliferation screens | `Supplement Table: SNV.xlsx` |
-| `Mouse_CRE_proliferation_hit.py` | Hit identification in in vivo CRE screens | `Supplement Table: CRE.xlsx` |
+| `CRE_proliferation_hit.py` | Hit identification in CRE proliferation screens | `Supplementary Table: CRE.xlsx` |
+| `CRE_drug_hit.py` | Hit identification in CRE drug response screens | `Supplementary Table: CRE.xlsx` |
+| `Gene_proliferation_hit.py` | Hit identification in gene proliferation screens | `Supplementary Table: Gene.xlsx` |
+| `Gene_drug_hit.py` | Hit identification in gene drug response screens | `Supplementary Table: Gene.xlsx` |
+| `BE_proliferation_hit.py` | Hit identification in base editing proliferation screens | `Supplementary Table: SNV.xlsx` |
+| `Mouse_CRE_proliferation_hit.py` | Hit identification in in vivo CRE screens | `Supplementary Table: CRE.xlsx` |
 
 
 ## Usage
